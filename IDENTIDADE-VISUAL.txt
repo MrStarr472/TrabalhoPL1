@@ -1,0 +1,11 @@
+Quanto à paleta de cores:
+
+Para o desenvolvimento do layout do site voltado à saúde mental entre os jovens, nosso grupo utilizou a harmonização monocromática baseada na cor roxa, buscando transmitir acolhimento e conforto visual. A paleta é composta pelas cores #7932B3 (Roxo Escuro), #7E23C7 (Roxo Intenso), #D4C2E8 (Lilás Claro) e #F8F5FA (Branco Suave), criando uma identidade visual harmoniosa e adequada ao tema.
+
+Os tons de roxo foram escolhidos por serem frequentemente associados à calma e ao bem-estar emocional, enquanto as cores claras tornam a interface mais leve e facilitam a leitura. Para garantir uma boa legibilidade, foram utilizados textos claros sobre fundos escuros e textos escuros sobre fundos claros. As principais combinações de cores foram verificadas em um teste de contraste conforme as diretrizes WCAG 2.1, atendendo ao nível AA e proporcionando uma experiência de leitura mais acessível.
+
+2. Quanto à tipografia:
+
+Para a tipografia do site, nosso grupo escolheu as fontes Montserrat para os títulos e Open Sans para o corpo do texto, ambas disponibilizadas pelo Google Fonts. A Montserrat foi utilizada por seu estilo moderno e pela boa legibilidade em títulos, enquanto a Open Sans foi escolhida por proporcionar uma leitura confortável em textos mais longos.
+
+Foram utilizados os pesos 700 para títulos, 600 para subtítulos e 400 para o corpo do texto, criando uma hierarquia visual clara. O tamanho base da fonte foi definido em 16px (1rem) e não foi necessário utilizar text-shadow, pois o contraste entre as cores da interface já garante boa legibilidade. Essa combinação reforça a identidade visual do site, transmitindo organização, clareza e acolhimento, características compatíveis com o tema da saúde mental.

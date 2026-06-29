@@ -1,0 +1,206 @@
+@charset "utf-8";
+.nav-links{
+    display:flex;
+    justify-content: space-between;
+    background-color:#7932B3;
+    height: 50px;
+    width: 96.67vw;
+    font-size: x-large;
+    padding-bottom: 10px;
+    padding-top: 30px;
+    padding-left: 0px;
+    padding-right: 50px;
+    margin: 0px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: #ffffff;
+}
+body{
+    background: #F8F5FA;
+    font-family: 'Open Sans', sans-serif;
+    font-size:1rem;
+}
+.card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px, 1fr));
+    width: 80%;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 25px;
+    background: #D4C2E8;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+.titulo{
+    font-size: 300%;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:700;
+}
+footer {
+    display:inline-block;
+    background-color:#7932B3;
+    height: 100%;
+    width: 97.5vw;
+    margin-top: 20px;
+    padding-left: 25px;
+    color: #ffffff;
+
+}
+h1,h3,h2 {
+    display: flex;
+    justify-content: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:700;
+    font-size:2.5rem;
+
+}
+.hero-btn {
+  display: inline-block;    
+  color: #ffffff;         
+  padding: 15px 40px;       
+  border-radius: 40px;      
+  font-weight: bold;
+  width: 202px ; 
+  height: 52px;
+  background-image: url(../img/aaa.png), linear-gradient(rgba(255, 255, 255, 1), rgba(255, 255, 255, 1));
+  background-size: cover;
+  background-position-x: -210px;
+  background-position-y: 2px;
+  font-size: 17px;
+}
+.integrante{
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    background-color:rgb(156, 111, 192);
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-2 {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    background-color:#D4C2E8;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.card-3 {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    width: 80%;
+    background-color:#D4C2E8;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.aside {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    width: 80%;
+    background-color:#7E23C7;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-left: 10px;
+    color: #ffffff;
+}
+h6 {
+    color : rgb(255, 0, 0);
+}
+.contato{
+    display: inline-block;
+    border: 2px solid rgb(166, 109, 189);
+    padding: 5px;
+    border-radius: 10px;
+    outline: 3px solid #bdbdbd;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+button[type="submit"] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px, 1fr));
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: rgb(153, 87, 207);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.card-4 {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    background-color:rgb(255, 255, 255);
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-left: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.glossario-table {
+  width: 100%;
+  border-collapse: collapse; 
+  font-family: Arial, sans-serif;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+/* Estilização do Cabeçalho */
+.glossario-table th {
+  background-color: #8e54b2; 
+  color: #ffffff;
+  text-align: left;
+  padding: 12px 15px;
+  font-weight: 600;          
+}
+
+.glossario-table td {
+  padding: 12px 15px;
+  color: #2c3e50;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.glossario-table tbody tr:nth-child(even) {
+  background-color: #f8f5fa;
+}
+
+.glossario-table tbody tr:hover {
+  background-color: #f1ebf7; 
+}
+a[target='_blank']::after {
+  content: " \2197";          
+  font-size: 0.85em;          
+  display: inline-block;      
+  color: #a87bc7;            
+  vertical-align: middle;     
+  margin-left: 3px;           
+}
